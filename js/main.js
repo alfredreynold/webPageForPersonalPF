@@ -331,16 +331,42 @@
     });
   }
 
-  // --- Parallax Effect on Hero (disabled on mobile for perf) ---
+  // --- Multi-Layer Parallax Effect on Hero ---
+  var parallaxLayers = document.querySelectorAll('.parallax-layer');
   var heroContent = document.querySelector('.hero-content');
-  var isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+  var heroSection = document.querySelector('.hero');
 
-  if (heroContent && !isTouch && !prefersReducedMotion) {
-    window.addEventListener('scroll', function() {
+  if (heroSection && !prefersReducedMotion) {
+    var ticking = false;
+
+    function updateParallax() {
       var scrollY = window.scrollY;
-      if (scrollY < window.innerHeight) {
-        heroContent.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
-        heroContent.style.opacity = 1 - (scrollY / window.innerHeight);
+      var heroHeight = heroSection.offsetHeight;
+
+      if (scrollY < heroHeight) {
+        var progress = scrollY / heroHeight;
+
+        // Move floating shape layers at different speeds
+        for (var i = 0; i < parallaxLayers.length; i++) {
+          var speed = parseFloat(parallaxLayers[i].getAttribute('data-speed')) || 0.2;
+          parallaxLayers[i].style.transform = 'translateY(' + (scrollY * speed) + 'px)';
+        }
+
+        // Hero content moves up slower + fades out
+        if (heroContent) {
+          var contentSpeed = parseFloat(heroContent.getAttribute('data-speed')) || 0.08;
+          heroContent.style.transform = 'translateY(' + (scrollY * contentSpeed) + 'px)';
+          heroContent.style.opacity = 1 - (progress * 1.2);
+        }
+      }
+
+      ticking = false;
+    }
+
+    window.addEventListener('scroll', function() {
+      if (!ticking) {
+        requestAnimationFrame(updateParallax);
+        ticking = true;
       }
     }, { passive: true });
   }

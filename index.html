@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alfred Reynold — Engineering Manager</title>
   <meta name="description" content="Alfred Reynold — Engineering Manager with 15+ years of experience spanning full-stack development, mobile engineering, DevOps, and team leadership. Building exceptional software products.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -35,7 +36,7 @@
       <li><a href="#work" class="nav-link">Work</a></li>
       <li><a href="#about" class="nav-link">About</a></li>
       <li><a href="#expertise" class="nav-link">Expertise</a></li>
-      <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+      <li><a href="#journey" class="nav-link">Journey</a></li>
       <li><a href="#contact" class="nav-link nav-link--cta">Get in Touch</a></li>
     </ul>
   </nav>
@@ -45,7 +46,22 @@
     <div class="hero-bg">
       <div class="hero-bg-overlay"></div>
     </div>
-    <div class="hero-content">
+    <!-- Parallax floating shapes -->
+    <div class="parallax-layer" data-speed="0.35">
+      <div class="parallax-shape shape-ring shape-1"></div>
+      <div class="parallax-shape shape-ring shape-2"></div>
+      <div class="parallax-shape shape-dot shape-3"></div>
+      <div class="parallax-shape shape-dot shape-4"></div>
+      <div class="parallax-shape shape-cross shape-5"></div>
+      <div class="parallax-shape shape-cross shape-6"></div>
+      <div class="parallax-shape shape-ring shape-7"></div>
+      <div class="parallax-shape shape-dot shape-8"></div>
+    </div>
+    <div class="parallax-layer" data-speed="0.6">
+      <div class="parallax-shape shape-glow shape-g1"></div>
+      <div class="parallax-shape shape-glow shape-g2"></div>
+    </div>
+    <div class="hero-content" data-speed="0.15">
       <p class="hero-greeting reveal">Hello, I'm</p>
       <h1 class="hero-title reveal">Alfred<br>Reynold</h1>
       <p class="hero-subtitle reveal">Engineering Manager &amp; Full-Stack Architect</p>
@@ -65,61 +81,75 @@
       <div class="section-header reveal">
         <span class="section-number">01</span>
         <h2 class="section-title">Selected Work</h2>
-        <p class="section-subtitle">Key projects and products I've built and led across healthcare, accessibility, data governance, and more.</p>
+        <p class="section-subtitle">Key projects and products I've built and led across healthcare, accessibility, data governance, fintech, and more.</p>
       </div>
 
       <div class="gallery">
-        <div class="gallery-item gallery-item--wide reveal" data-category="healthcare">
-          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80')"></div>
+        <!-- Wayfair / Canterr -->
+        <div class="gallery-item gallery-item--wide reveal" data-category="asset-management">
+          <div class="gallery-image" style="background-image: url('images/fullstack.svg')"></div>
           <div class="gallery-overlay">
-            <span class="gallery-category">Healthcare</span>
-            <h3 class="gallery-title">EMIS / NHS</h3>
-            <p class="gallery-desc">Healthcare applications serving the UK's National Health Service</p>
+            <span class="gallery-category">Asset Management</span>
+            <h3 class="gallery-title">Wayfair (via Canterr)</h3>
+            <p class="gallery-desc">Led migration of asset management platform, saving $10K/month and reducing dev time by 25%</p>
           </div>
         </div>
 
-        <div class="gallery-item reveal" data-category="accessibility">
-          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80')"></div>
-          <div class="gallery-overlay">
-            <span class="gallery-category">Accessibility</span>
-            <h3 class="gallery-title">Avaz</h3>
-            <p class="gallery-desc">Communication tools for children with autism</p>
-          </div>
+        <!-- EMIS Health / NHS -->
+        <div class="gallery-item reveal" data-category="healthcare">
+          <a href="https://itunes.apple.com/us/app/patient-access/id612905214?mt=8" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;height:100%">
+            <div class="gallery-image" style="background-image: url('images/healthcare.svg')"></div>
+            <div class="gallery-overlay">
+              <span class="gallery-category">Healthcare</span>
+              <h3 class="gallery-title">EMIS Health / NHS</h3>
+              <p class="gallery-desc">Patient Access iOS app and EPMA for the UK's National Health Service</p>
+            </div>
+          </a>
         </div>
 
+        <!-- Alation -->
         <div class="gallery-item reveal" data-category="data">
-          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80')"></div>
-          <div class="gallery-overlay">
-            <span class="gallery-category">Data Governance</span>
-            <h3 class="gallery-title">Alation</h3>
-            <p class="gallery-desc">Enterprise data intelligence and governance platform</p>
-          </div>
+          <a href="https://www.alation.com/product/data-governance-app/" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;height:100%">
+            <div class="gallery-image" style="background-image: url('images/data-governance.svg')"></div>
+            <div class="gallery-overlay">
+              <span class="gallery-category">Data Governance</span>
+              <h3 class="gallery-title">Alation</h3>
+              <p class="gallery-desc">Enterprise data governance app enabling secure access in hybrid &amp; multi-cloud environments</p>
+            </div>
+          </a>
         </div>
 
-        <div class="gallery-item reveal" data-category="mobile">
-          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80')"></div>
-          <div class="gallery-overlay">
-            <span class="gallery-category">Mobile</span>
-            <h3 class="gallery-title">iOS &amp; Flutter Apps</h3>
-            <p class="gallery-desc">Cross-platform mobile development</p>
-          </div>
+        <!-- RateCity -->
+        <div class="gallery-item reveal" data-category="fintech">
+          <a href="https://www.ratecity.com.au/" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;height:100%">
+            <div class="gallery-image" style="background-image: url('images/mobile.svg')"></div>
+            <div class="gallery-overlay">
+              <span class="gallery-category">Fintech</span>
+              <h3 class="gallery-title">RateCity</h3>
+              <p class="gallery-desc">Australia's popular comparison website — improved load time by 90% and core web vitals</p>
+            </div>
+          </a>
         </div>
 
-        <div class="gallery-item gallery-item--tall reveal" data-category="engineering">
-          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80')"></div>
-          <div class="gallery-overlay">
-            <span class="gallery-category">Full-Stack</span>
-            <h3 class="gallery-title">Web Platforms</h3>
-            <p class="gallery-desc">React, Next.js, Remix, Node.js, Django, Spring Boot</p>
-          </div>
+        <!-- Avaz / Accessibility -->
+        <div class="gallery-item gallery-item--tall reveal" data-category="accessibility">
+          <a href="https://itunes.apple.com/us/app/freespeech-build-language/id1047763490" target="_blank" rel="noopener noreferrer" style="display:block;width:100%;height:100%">
+            <div class="gallery-image" style="background-image: url('images/accessibility.svg')"></div>
+            <div class="gallery-overlay">
+              <span class="gallery-category">Accessibility</span>
+              <h3 class="gallery-title">Avaz &amp; FreeSpeech</h3>
+              <p class="gallery-desc">Communication tools for children with autism — iOS apps, Unity 3D hybrid, localized to 4 languages</p>
+            </div>
+          </a>
         </div>
 
+        <!-- AI / Deep Learning -->
         <div class="gallery-item gallery-item--wide reveal" data-category="ai">
-          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80')"></div>
+          <div class="gallery-image" style="background-image: url('images/ai-ml.svg')"></div>
           <div class="gallery-overlay">
-            <span class="gallery-category">AI / ML</span>
-            <h3 class="gallery-title">Deep Learning</h3>
-            <p class="gallery-desc">Machine learning and AI research exploration</p>
+            <span class="gallery-category">AI / Deep Learning</span>
+            <h3 class="gallery-title">Neural Networks &amp; Computer Vision</h3>
+            <p class="gallery-desc">Machine learning, AR, and computer vision projects — certified in Deep Learning specialization</p>
           </div>
         </div>
       </div>
@@ -132,7 +162,7 @@
       <div class="about-grid">
         <div class="about-image reveal">
           <div class="about-image-wrapper">
-            <div class="about-image-inner" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80')"></div>
+            <div class="about-image-inner" style="background-image: url('images/about.svg')"></div>
           </div>
           <div class="about-image-accent"></div>
         </div>
@@ -141,9 +171,9 @@
             <span class="section-number">02</span>
             <h2 class="section-title">About Me</h2>
           </div>
-          <p class="about-text reveal">I'm an Engineering Manager based in Tamil Nadu, India, with 15+ years of experience spanning full-stack development, mobile engineering, embedded systems, and team leadership. I hold a B.E. in Electrical and Electronics from Anna University.</p>
-          <p class="about-text reveal">My career has taken me from electrical engineering and banking operations into software development, and steadily into engineering leadership. I've led teams across healthcare (EMIS/NHS), accessibility (Avaz for autism), data governance (Alation), and more — always focused on building products that make a meaningful impact.</p>
-          <p class="about-text reveal">I thrive at the intersection of hands-on engineering and people leadership, bringing a rare breadth of technical skill — from React and Node.js to iOS native, Flutter, Unity3D, and deep learning.</p>
+          <p class="about-text reveal">A highly motivated and results-oriented software engineer with a strong background in web and mobile application development. I hold a B.E. in Electrical and Electronics from AIHT, Anna University, and have spent over 15 years building and leading teams across diverse domains.</p>
+          <p class="about-text reveal">My career has taken me from banking operations at TCS to electrical engineering, and then into software development — steadily growing into engineering leadership. I've led teams across healthcare (EMIS/NHS), accessibility (Avaz for autism), data governance (Alation), fintech (RateCity), and enterprise asset management (Wayfair).</p>
+          <p class="about-text reveal">I thrive at the intersection of hands-on engineering and people leadership, bringing a rare breadth of technical skill — from React and Node.js to native iOS, Flutter, Unity3D, and deep learning. I'm committed to delivering high-quality solutions that exceed expectations.</p>
           <div class="about-stats reveal">
             <div class="stat">
               <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
@@ -151,11 +181,11 @@
             </div>
             <div class="stat">
               <span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span>
-              <span class="stat-label">Teams Led</span>
+              <span class="stat-label">Companies</span>
             </div>
             <div class="stat">
-              <span class="stat-number" data-target="90">0</span><span class="stat-suffix">%</span>
-              <span class="stat-label">Load Time Improved</span>
+              <span class="stat-number" data-target="9">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Shipped Products</span>
             </div>
           </div>
         </div>
@@ -177,9 +207,18 @@
           <div class="service-icon">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
           </div>
-          <h3 class="service-title">Full-Stack Development</h3>
-          <p class="service-desc">Frontend with React, Next.js, and Remix. Backend with Node.js, Python/Django, and Java/Spring Boot. End-to-end product engineering.</p>
-          <span class="service-link">React &middot; Node &middot; Python &middot; Java</span>
+          <h3 class="service-title">Frontend Development</h3>
+          <p class="service-desc">Building modern web experiences with React, Next.js, and Remix. Expert in JavaScript/TypeScript, Redux, Apollo, and CSS/Styled Components.</p>
+          <span class="service-link">React &middot; Next.js &middot; Remix &middot; TypeScript</span>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+          </div>
+          <h3 class="service-title">Backend &amp; Databases</h3>
+          <p class="service-desc">Server-side engineering with Node.js/Express, Python/Django, and Java/Spring Boot. Experienced with MongoDB, PostgreSQL, GraphQL, and Elasticsearch.</p>
+          <span class="service-link">Node.js &middot; Python &middot; Java &middot; GraphQL</span>
         </div>
 
         <div class="service-card reveal">
@@ -187,8 +226,8 @@
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
           </div>
           <h3 class="service-title">Mobile Engineering</h3>
-          <p class="service-desc">Native iOS development, cross-platform apps with Flutter, and immersive experiences with Unity3D. Building for every screen.</p>
-          <span class="service-link">iOS &middot; Flutter &middot; Unity3D</span>
+          <p class="service-desc">Native iOS with Objective-C and Swift, cross-platform apps with Flutter, Android with Java/Kotlin, and immersive experiences with Unity3D.</p>
+          <span class="service-link">iOS &middot; Swift &middot; Flutter &middot; Unity3D</span>
         </div>
 
         <div class="service-card reveal">
@@ -196,8 +235,8 @@
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
           </div>
           <h3 class="service-title">Engineering Leadership</h3>
-          <p class="service-desc">Leading teams of 4-8 engineers, driving 25% faster dev cycles, and delivering $10K/month in cost savings through technical strategy.</p>
-          <span class="service-link">Team Leadership &middot; Strategy &middot; Mentoring</span>
+          <p class="service-desc">Leading teams of 4-8 engineers across companies like Canterr, Alation, and Fullness.io. Driving agile processes, mentoring, and delivering measurable results.</p>
+          <span class="service-link">Team Lead &middot; Agile &middot; Scrum &middot; Mentoring</span>
         </div>
 
         <div class="service-card reveal">
@@ -205,103 +244,144 @@
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
           </div>
           <h3 class="service-title">DevOps &amp; Cloud</h3>
-          <p class="service-desc">CI/CD pipelines, infrastructure automation, and cloud architecture. Ensuring reliable, scalable deployments across environments.</p>
-          <span class="service-link">DevOps &middot; CI/CD &middot; Cloud</span>
+          <p class="service-desc">CI/CD pipelines and containerized deployments with Docker, Kubernetes, and Jenkins. Infrastructure automation for reliable, scalable systems.</p>
+          <span class="service-link">Docker &middot; Kubernetes &middot; Jenkins</span>
         </div>
 
         <div class="service-card reveal">
           <div class="service-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
           </div>
           <h3 class="service-title">AI &amp; Deep Learning</h3>
-          <p class="service-desc">Exploring machine learning and deep learning through continuous education, with Coursera certifications in neural networks and AI.</p>
-          <span class="service-link">ML &middot; Deep Learning &middot; AI</span>
-        </div>
-
-        <div class="service-card reveal">
-          <div class="service-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-          </div>
-          <h3 class="service-title">Impactful Domains</h3>
-          <p class="service-desc">Proven track record in healthcare (EMIS/NHS), accessibility tools (Avaz for autism), and enterprise data governance (Alation).</p>
-          <span class="service-link">Healthcare &middot; Accessibility &middot; Data</span>
+          <p class="service-desc">Certified in Neural Networks, Hyperparameter Tuning, and ML Project Structuring. Experienced with TensorFlow, Keras, Scikit-learn, and CNN/RNN/LSTM architectures.</p>
+          <span class="service-link">TensorFlow &middot; Keras &middot; CNN &middot; RNN</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials Section -->
-  <section class="section testimonials" id="testimonials">
+  <!-- Career Journey Section -->
+  <section class="section testimonials" id="journey">
     <div class="container">
       <div class="section-header section-header--center reveal">
         <span class="section-number">04</span>
-        <h2 class="section-title">What People Say</h2>
+        <h2 class="section-title">Career Journey</h2>
+        <p class="section-subtitle">15+ years of growth across engineering, leadership, and diverse technology domains.</p>
       </div>
 
-      <div class="testimonials-slider" id="testimonials-slider">
-        <div class="testimonial-track" id="testimonial-track">
-          <div class="testimonial-card">
-            <div class="testimonial-stars">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Engineering Manager</h3>
+              <span class="timeline-date">Apr 2023 — Present</span>
             </div>
-            <blockquote class="testimonial-quote">"Alfred's technical breadth is remarkable — he can go deep on frontend, backend, mobile, or DevOps with equal confidence. But what truly sets him apart is how he empowers the engineers around him to grow."</blockquote>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">VP</div>
-              <div>
-                <span class="testimonial-name">VP of Engineering</span>
-                <span class="testimonial-role">Healthcare Technology Company</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <div class="testimonial-stars">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-            </div>
-            <blockquote class="testimonial-quote">"Working with Alfred on the accessibility platform was transformative. He brought not just technical skill, but genuine passion for making technology accessible to children who need it most."</blockquote>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">PM</div>
-              <div>
-                <span class="testimonial-name">Product Manager</span>
-                <span class="testimonial-role">Accessibility Technology Startup</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <div class="testimonial-stars">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-            </div>
-            <blockquote class="testimonial-quote">"Alfred drove a 90% improvement in our app's load time and saved us $10K monthly in infrastructure costs. He thinks holistically about problems — from code quality to team velocity to business impact."</blockquote>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">CTO</div>
-              <div>
-                <span class="testimonial-name">CTO</span>
-                <span class="testimonial-role">Enterprise SaaS Company</span>
-              </div>
-            </div>
+            <p class="timeline-company">Canterr, for Wayfair client</p>
+            <p class="timeline-desc">Led a team of 8 engineers migrating the asset management platform. Achieved $10K/month cost savings by eliminating unused storage files. Migrated the entire UI framework, improving responsiveness and reducing development time by 25%.</p>
           </div>
         </div>
-        <div class="testimonial-nav">
-          <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous testimonial">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-          </button>
-          <div class="testimonial-dots" id="testimonial-dots"></div>
-          <button class="testimonial-btn" id="testimonial-next" aria-label="Next testimonial">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-          </button>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Senior Software Engineer IV</h3>
+              <span class="timeline-date">May 2022 — Nov 2022</span>
+            </div>
+            <p class="timeline-company">Alation</p>
+            <p class="timeline-desc">Managed a team of 4 members developing the data governance app that simplifies secure data access across hybrid and multi-cloud environments.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Full Stack Developer</h3>
+              <span class="timeline-date">Oct 2020 — Apr 2022</span>
+            </div>
+            <p class="timeline-company">Fullness.io / RateCity</p>
+            <p class="timeline-desc">Led a team of 5 engineers optimizing Australia's popular comparison website. Improved website load time by 90%, guided the team in adopting Remix.run, and played a key role in passing Google's performance test for core web vitals.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Senior Software Technologist</h3>
+              <span class="timeline-date">Jun 2019 — Jul 2020</span>
+            </div>
+            <p class="timeline-company">CES IT Ltd</p>
+            <p class="timeline-desc">Converted product vision into user stories, prioritized the product backlog, and managed new feature development and defects using agile processes.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Senior Software Associate</h3>
+              <span class="timeline-date">May 2016 — Jan 2019</span>
+            </div>
+            <p class="timeline-company">EMIS Health UK</p>
+            <p class="timeline-desc">Spearheaded a team building NHS healthcare apps. Developed the B2B EPMA iOS app, created internal web apps with React and Node.js, and explored Computer Vision, AR, and machine learning projects.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Software Engineer</h3>
+              <span class="timeline-date">Feb 2014 — May 2016</span>
+            </div>
+            <p class="timeline-company">Invention Labs, Chennai</p>
+            <p class="timeline-desc">Built Avaz and FreeSpeech apps for children with autism. Developed iOS apps, implemented Unity3D analytics for iOS/OSX, created hybrid apps, and localized an entire iOS app to 4 languages.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Engineer</h3>
+              <span class="timeline-date">Feb 2012 — Jan 2014</span>
+            </div>
+            <p class="timeline-company">Tony Trans, Neyveli</p>
+            <p class="timeline-desc">Developed a program to design the iron core of an electrical transformer for given current values — bridging electrical engineering with software.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Associate</h3>
+              <span class="timeline-date">Mar 2010 — Jan 2012</span>
+            </div>
+            <p class="timeline-company">TCS, Chennai</p>
+            <p class="timeline-desc">Started in banking operations for Citibank (UK). Wrote scripts to minimize processing time for various operations — the spark that ignited a career in software engineering.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education & Certifications -->
+      <div class="credentials-grid reveal">
+        <div class="credential-card">
+          <div class="credential-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"></path></svg>
+          </div>
+          <h4 class="credential-title">B.E. Electrical &amp; Electronics</h4>
+          <p class="credential-subtitle">AIHT — Anna University, 2005–2009</p>
+        </div>
+        <div class="credential-card">
+          <div class="credential-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          </div>
+          <h4 class="credential-title">Deep Learning Specialization</h4>
+          <p class="credential-subtitle">Coursera — Neural Networks, Hyperparameter Tuning, ML Projects</p>
         </div>
       </div>
     </div>
@@ -318,24 +398,22 @@
           </div>
           <p class="contact-text reveal">Looking for a technical leader who can build products end-to-end? Whether it's consulting, team leadership, or hands-on engineering — let's talk about how I can help your next project succeed.</p>
           <div class="contact-details reveal">
-            <a href="mailto:hello@alfredreynold.com" class="contact-detail">
+            <a href="mailto:reynoldalfred@gmail.com" class="contact-detail">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-              hello@alfredreynold.com
+              reynoldalfred@gmail.com
+            </a>
+            <a href="tel:+917708187940" class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              (+91) 7708187940
             </a>
             <span class="contact-detail">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              Tamil Nadu, India
+              Cuddalore, Tamil Nadu, India
             </span>
           </div>
           <div class="contact-socials reveal">
-            <a href="#" class="social-link" aria-label="GitHub">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/alfred-reynold/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-            </a>
-            <a href="#" class="social-link" aria-label="Twitter">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
             </a>
           </div>
         </div>
@@ -353,8 +431,9 @@
               <option value="" disabled selected>What can I help with?</option>
               <option value="consulting">Technical Consulting</option>
               <option value="leadership">Engineering Leadership</option>
-              <option value="development">Full-Stack Development</option>
+              <option value="fullstack">Full-Stack Development</option>
               <option value="mobile">Mobile App Development</option>
+              <option value="devops">DevOps &amp; Cloud</option>
               <option value="other">Other</option>
             </select>
             <label for="service" class="form-label form-label--select">Service Type</label>
@@ -381,6 +460,7 @@
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#expertise">Expertise</a>
+        <a href="#journey">Journey</a>
         <a href="#contact">Contact</a>
       </div>
     </div>

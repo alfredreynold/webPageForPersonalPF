@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="aig1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a1a"/>
+      <stop offset="100%" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <linearGradient id="aig2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="aig3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#aig1)"/>
+  <!-- Central glow -->
+  <circle cx="400" cy="300" r="250" fill="url(#aig3)"/>
+  <!-- Neural network -->
+  <!-- Input layer -->
+  <g fill="none" stroke="#6366f1" stroke-width="1">
+    <circle cx="150" cy="150" r="16" opacity="0.3"/><circle cx="150" cy="150" r="6" fill="#6366f1" opacity="0.4"/>
+    <circle cx="150" cy="250" r="16" opacity="0.3"/><circle cx="150" cy="250" r="6" fill="#6366f1" opacity="0.4"/>
+    <circle cx="150" cy="350" r="16" opacity="0.3"/><circle cx="150" cy="350" r="6" fill="#6366f1" opacity="0.4"/>
+    <circle cx="150" cy="450" r="16" opacity="0.3"/><circle cx="150" cy="450" r="6" fill="#6366f1" opacity="0.4"/>
+  </g>
+  <!-- Hidden layer 1 -->
+  <g fill="none" stroke="#818cf8" stroke-width="1">
+    <circle cx="320" cy="120" r="16" opacity="0.3"/><circle cx="320" cy="120" r="6" fill="#818cf8" opacity="0.4"/>
+    <circle cx="320" cy="220" r="16" opacity="0.3"/><circle cx="320" cy="220" r="6" fill="#818cf8" opacity="0.4"/>
+    <circle cx="320" cy="320" r="16" opacity="0.3"/><circle cx="320" cy="320" r="6" fill="#818cf8" opacity="0.4"/>
+    <circle cx="320" cy="420" r="16" opacity="0.3"/><circle cx="320" cy="420" r="6" fill="#818cf8" opacity="0.4"/>
+    <circle cx="320" cy="500" r="16" opacity="0.25"/><circle cx="320" cy="500" r="6" fill="#818cf8" opacity="0.3"/>
+  </g>
+  <!-- Hidden layer 2 -->
+  <g fill="none" stroke="#a855f7" stroke-width="1">
+    <circle cx="490" cy="170" r="16" opacity="0.3"/><circle cx="490" cy="170" r="6" fill="#a855f7" opacity="0.4"/>
+    <circle cx="490" cy="280" r="16" opacity="0.3"/><circle cx="490" cy="280" r="6" fill="#a855f7" opacity="0.4"/>
+    <circle cx="490" cy="390" r="16" opacity="0.3"/><circle cx="490" cy="390" r="6" fill="#a855f7" opacity="0.4"/>
+  </g>
+  <!-- Output layer -->
+  <g fill="none" stroke="#c084fc" stroke-width="1">
+    <circle cx="650" cy="240" r="18" opacity="0.35"/><circle cx="650" cy="240" r="7" fill="#c084fc" opacity="0.5"/>
+    <circle cx="650" cy="360" r="18" opacity="0.35"/><circle cx="650" cy="360" r="7" fill="#c084fc" opacity="0.5"/>
+  </g>
+  <!-- Connections: input to hidden1 -->
+  <g stroke="#6366f1" stroke-width="0.6" opacity="0.1">
+    <line x1="166" y1="150" x2="304" y2="120"/><line x1="166" y1="150" x2="304" y2="220"/>
+    <line x1="166" y1="150" x2="304" y2="320"/><line x1="166" y1="150" x2="304" y2="420"/>
+    <line x1="166" y1="250" x2="304" y2="120"/><line x1="166" y1="250" x2="304" y2="220"/>
+    <line x1="166" y1="250" x2="304" y2="320"/><line x1="166" y1="250" x2="304" y2="420"/>
+    <line x1="166" y1="350" x2="304" y2="120"/><line x1="166" y1="350" x2="304" y2="220"/>
+    <line x1="166" y1="350" x2="304" y2="320"/><line x1="166" y1="350" x2="304" y2="420"/>
+    <line x1="166" y1="450" x2="304" y2="220"/><line x1="166" y1="450" x2="304" y2="320"/>
+    <line x1="166" y1="450" x2="304" y2="420"/><line x1="166" y1="450" x2="304" y2="500"/>
+  </g>
+  <!-- Connections: hidden1 to hidden2 -->
+  <g stroke="#818cf8" stroke-width="0.6" opacity="0.1">
+    <line x1="336" y1="120" x2="474" y2="170"/><line x1="336" y1="120" x2="474" y2="280"/>
+    <line x1="336" y1="220" x2="474" y2="170"/><line x1="336" y1="220" x2="474" y2="280"/>
+    <line x1="336" y1="220" x2="474" y2="390"/>
+    <line x1="336" y1="320" x2="474" y2="170"/><line x1="336" y1="320" x2="474" y2="280"/>
+    <line x1="336" y1="320" x2="474" y2="390"/>
+    <line x1="336" y1="420" x2="474" y2="280"/><line x1="336" y1="420" x2="474" y2="390"/>
+    <line x1="336" y1="500" x2="474" y2="390"/>
+  </g>
+  <!-- Connections: hidden2 to output -->
+  <g stroke="#a855f7" stroke-width="0.8" opacity="0.12">
+    <line x1="506" y1="170" x2="632" y2="240"/><line x1="506" y1="170" x2="632" y2="360"/>
+    <line x1="506" y1="280" x2="632" y2="240"/><line x1="506" y1="280" x2="632" y2="360"/>
+    <line x1="506" y1="390" x2="632" y2="240"/><line x1="506" y1="390" x2="632" y2="360"/>
+  </g>
+  <!-- Some highlighted connections (active signal path) -->
+  <g stroke="url(#aig2)" stroke-width="1.5" opacity="0.2">
+    <line x1="166" y1="250" x2="304" y2="220"/>
+    <line x1="336" y1="220" x2="474" y2="280"/>
+    <line x1="506" y1="280" x2="632" y2="240"/>
+  </g>
+  <!-- Floating mathematical symbols (abstract) -->
+  <g fill="#818cf8" opacity="0.08" font-family="serif" font-size="24">
+    <text x="60" y="80" font-style="italic">f(x)</text>
+    <text x="700" y="100" font-style="italic">W</text>
+    <text x="680" y="520" font-style="italic">b</text>
+    <text x="70" y="540" font-style="italic">L</text>
+  </g>
+  <!-- Sigma symbol -->
+  <text x="380" y="310" fill="#a855f7" opacity="0.08" font-family="serif" font-size="60" text-anchor="middle" font-style="italic">&#x03A3;</text>
+  <!-- Decorative dots -->
+  <g fill="#c084fc" opacity="0.15">
+    <circle cx="80" cy="300" r="2"/><circle cx="720" cy="300" r="2"/>
+    <circle cx="400" cy="60" r="2"/><circle cx="400" cy="550" r="2"/>
+  </g>
+</svg>

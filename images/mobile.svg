@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="mg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="mg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="mg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#mg1)"/>
+  <!-- Background circles -->
+  <circle cx="300" cy="300" r="250" fill="#6366f1" opacity="0.03"/>
+  <circle cx="300" cy="300" r="180" fill="#a855f7" opacity="0.04"/>
+  <!-- Phone outline - main device -->
+  <g transform="translate(220,100)">
+    <rect x="0" y="0" width="160" height="300" rx="24" fill="none" stroke="#818cf8" stroke-width="2" opacity="0.3"/>
+    <rect x="8" y="40" width="144" height="220" rx="4" fill="#1a1a2e" opacity="0.6"/>
+    <!-- Screen content lines -->
+    <rect x="20" y="55" width="80" height="8" rx="4" fill="url(#mg2)" opacity="0.25"/>
+    <rect x="20" y="75" width="120" height="6" rx="3" fill="#818cf8" opacity="0.1"/>
+    <rect x="20" y="90" width="100" height="6" rx="3" fill="#818cf8" opacity="0.08"/>
+    <!-- UI card on screen -->
+    <rect x="20" y="110" width="120" height="60" rx="8" fill="#6366f1" opacity="0.1"/>
+    <circle cx="44" cy="135" r="12" fill="url(#mg2)" opacity="0.2"/>
+    <rect x="64" y="128" width="60" height="5" rx="2.5" fill="#818cf8" opacity="0.15"/>
+    <rect x="64" y="140" width="40" height="4" rx="2" fill="#818cf8" opacity="0.1"/>
+    <!-- Another card -->
+    <rect x="20" y="180" width="120" height="50" rx="8" fill="#a855f7" opacity="0.08"/>
+    <rect x="32" y="195" width="50" height="5" rx="2.5" fill="#818cf8" opacity="0.12"/>
+    <rect x="32" y="208" width="80" height="4" rx="2" fill="#818cf8" opacity="0.08"/>
+    <!-- Notch -->
+    <rect x="55" y="10" width="50" height="6" rx="3" fill="#818cf8" opacity="0.15"/>
+    <!-- Home indicator -->
+    <rect x="50" y="280" width="60" height="4" rx="2" fill="#818cf8" opacity="0.15"/>
+  </g>
+  <!-- Second phone (behind, slightly offset) -->
+  <g transform="translate(320,140) rotate(8)" opacity="0.4">
+    <rect x="0" y="0" width="140" height="260" rx="20" fill="none" stroke="#a855f7" stroke-width="1.5" opacity="0.3"/>
+    <rect x="8" y="35" width="124" height="190" rx="4" fill="#1a1a2e" opacity="0.3"/>
+    <rect x="20" y="50" width="70" height="6" rx="3" fill="#a855f7" opacity="0.15"/>
+    <rect x="20" y="65" width="100" height="5" rx="2.5" fill="#a855f7" opacity="0.08"/>
+  </g>
+  <!-- Flutter-like diamond icon -->
+  <g transform="translate(140,420) rotate(45)" opacity="0.2">
+    <rect x="0" y="0" width="40" height="40" rx="4" fill="url(#mg2)"/>
+    <rect x="10" y="10" width="20" height="20" rx="2" fill="#22d3ee" opacity="0.5"/>
+  </g>
+  <!-- iOS Swift-like bird shape (abstract) -->
+  <g transform="translate(440,430)" opacity="0.15">
+    <path d="M0,0 C20,-30 50,-20 40,10 C50,-5 70,5 50,25 C60,15 60,40 35,40 C45,50 20,55 10,40 C-5,50 -15,30 0,20 C-15,25 -15,5 0,0Z" fill="url(#mg2)"/>
+  </g>
+  <!-- Floating elements -->
+  <circle cx="120" cy="200" r="30" fill="#6366f1" opacity="0.06"/>
+  <circle cx="500" cy="180" r="25" fill="#a855f7" opacity="0.06"/>
+  <circle cx="100" cy="350" r="20" fill="#22d3ee" opacity="0.05"/>
+  <!-- Connection dots and lines -->
+  <g opacity="0.1" stroke="#818cf8" stroke-width="0.8">
+    <line x1="140" y1="420" x2="220" y2="350"/>
+    <line x1="440" y1="430" x2="380" y2="380"/>
+  </g>
+  <g fill="#818cf8" opacity="0.15">
+    <circle cx="100" cy="130" r="2"/><circle cx="520" cy="300" r="2.5"/>
+    <circle cx="80" cy="480" r="2"/><circle cx="530" cy="500" r="2"/>
+  </g>
+</svg>
