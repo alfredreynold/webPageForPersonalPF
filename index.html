@@ -1,62 +1,388 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <title>Bootstrap 101 Template</title>
-
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/myCSS.css" rel="stylesheet">
-    <script src="bower_components/webcomponentsjs/webcomponents.min.js"></script>
-    <link href="bower_components/paper-item/paper-item.html" rel="import">
-    <link href="bower_components/paper-shadow/paper-shadow.html" rel="import">
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfred Reynold — Engineering Manager</title>
+  <meta name="description" content="Alfred Reynold — Engineering Manager with 15+ years of experience spanning full-stack development, mobile engineering, DevOps, and team leadership. Building exceptional software products.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <script src="js/jquery-1.11.3.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/reno.js"></script>
-    <div class="iSidebar">        
-        <ul class="nav nav-stacked" data-spy="affix" data-offset-top="0">
-            <li>
-                <paper-item class="row">Alfred Reynold</paper-item>
-            </li>
-            <li>
-                <paper-item class="row item active papBut" href="#list1">Menu1</paper-item>
-            </li>
-            <li>
-                <paper-item class="row item papBut" href="#list2">Menu2</paper-item>
-            </li>
-            <li>
-                <paper-item class="row item papBut" href="#list3">Menu3</paper-item>
-            </li>
-            <li>
-                <paper-item class="row item papBut" href="#list4">Menu4</paper-item>
-            </li>
-        </ul>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <span class="loader-text">Alfred Reynold</span>
     </div>
-    <div  id="list1" class="iSection">
-        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">AR</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#work" class="nav-link">Work</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#expertise" class="nav-link">Expertise</a></li>
+      <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+      <li><a href="#contact" class="nav-link nav-link--cta">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-overlay"></div>
     </div>
-    <div  id="list2" class="iSection">
-        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-title reveal">Alfred<br>Reynold</h1>
+      <p class="hero-subtitle reveal">Engineering Manager &amp; Full-Stack Architect</p>
+      <a href="#work" class="hero-cta reveal">
+        <span>View My Work</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+      </a>
     </div>
-    <div id="list3" class="iSection">
-        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+    <div class="hero-scroll-indicator">
+      <div class="hero-scroll-line"></div>
     </div>
-    <div id="list4" class="iSection">
-        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+  </section>
+
+  <!-- Work / Projects Section -->
+  <section class="section work" id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-number">01</span>
+        <h2 class="section-title">Selected Work</h2>
+        <p class="section-subtitle">Key projects and products I've built and led across healthcare, accessibility, data governance, and more.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item gallery-item--wide reveal" data-category="healthcare">
+          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80')"></div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Healthcare</span>
+            <h3 class="gallery-title">EMIS / NHS</h3>
+            <p class="gallery-desc">Healthcare applications serving the UK's National Health Service</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="accessibility">
+          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80')"></div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Accessibility</span>
+            <h3 class="gallery-title">Avaz</h3>
+            <p class="gallery-desc">Communication tools for children with autism</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="data">
+          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80')"></div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Data Governance</span>
+            <h3 class="gallery-title">Alation</h3>
+            <p class="gallery-desc">Enterprise data intelligence and governance platform</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="mobile">
+          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80')"></div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Mobile</span>
+            <h3 class="gallery-title">iOS &amp; Flutter Apps</h3>
+            <p class="gallery-desc">Cross-platform mobile development</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall reveal" data-category="engineering">
+          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80')"></div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">Full-Stack</span>
+            <h3 class="gallery-title">Web Platforms</h3>
+            <p class="gallery-desc">React, Next.js, Remix, Node.js, Django, Spring Boot</p>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide reveal" data-category="ai">
+          <div class="gallery-image" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80')"></div>
+          <div class="gallery-overlay">
+            <span class="gallery-category">AI / ML</span>
+            <h3 class="gallery-title">Deep Learning</h3>
+            <p class="gallery-desc">Machine learning and AI research exploration</p>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-image-wrapper">
+            <div class="about-image-inner" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80')"></div>
+          </div>
+          <div class="about-image-accent"></div>
+        </div>
+        <div class="about-content">
+          <div class="section-header reveal">
+            <span class="section-number">02</span>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <p class="about-text reveal">I'm an Engineering Manager based in Tamil Nadu, India, with 15+ years of experience spanning full-stack development, mobile engineering, embedded systems, and team leadership. I hold a B.E. in Electrical and Electronics from Anna University.</p>
+          <p class="about-text reveal">My career has taken me from electrical engineering and banking operations into software development, and steadily into engineering leadership. I've led teams across healthcare (EMIS/NHS), accessibility (Avaz for autism), data governance (Alation), and more — always focused on building products that make a meaningful impact.</p>
+          <p class="about-text reveal">I thrive at the intersection of hands-on engineering and people leadership, bringing a rare breadth of technical skill — from React and Node.js to iOS native, Flutter, Unity3D, and deep learning.</p>
+          <div class="about-stats reveal">
+            <div class="stat">
+              <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Teams Led</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="90">0</span><span class="stat-suffix">%</span>
+              <span class="stat-label">Load Time Improved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise Section -->
+  <section class="section services" id="expertise">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <span class="section-number">03</span>
+        <h2 class="section-title">Expertise</h2>
+        <p class="section-subtitle">A broad and deep technical toolkit combined with proven leadership capabilities.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+          <h3 class="service-title">Full-Stack Development</h3>
+          <p class="service-desc">Frontend with React, Next.js, and Remix. Backend with Node.js, Python/Django, and Java/Spring Boot. End-to-end product engineering.</p>
+          <span class="service-link">React &middot; Node &middot; Python &middot; Java</span>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          </div>
+          <h3 class="service-title">Mobile Engineering</h3>
+          <p class="service-desc">Native iOS development, cross-platform apps with Flutter, and immersive experiences with Unity3D. Building for every screen.</p>
+          <span class="service-link">iOS &middot; Flutter &middot; Unity3D</span>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3 class="service-title">Engineering Leadership</h3>
+          <p class="service-desc">Leading teams of 4-8 engineers, driving 25% faster dev cycles, and delivering $10K/month in cost savings through technical strategy.</p>
+          <span class="service-link">Team Leadership &middot; Strategy &middot; Mentoring</span>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+          </div>
+          <h3 class="service-title">DevOps &amp; Cloud</h3>
+          <p class="service-desc">CI/CD pipelines, infrastructure automation, and cloud architecture. Ensuring reliable, scalable deployments across environments.</p>
+          <span class="service-link">DevOps &middot; CI/CD &middot; Cloud</span>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+          </div>
+          <h3 class="service-title">AI &amp; Deep Learning</h3>
+          <p class="service-desc">Exploring machine learning and deep learning through continuous education, with Coursera certifications in neural networks and AI.</p>
+          <span class="service-link">ML &middot; Deep Learning &middot; AI</span>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <h3 class="service-title">Impactful Domains</h3>
+          <p class="service-desc">Proven track record in healthcare (EMIS/NHS), accessibility tools (Avaz for autism), and enterprise data governance (Alation).</p>
+          <span class="service-link">Healthcare &middot; Accessibility &middot; Data</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <span class="section-number">04</span>
+        <h2 class="section-title">What People Say</h2>
+      </div>
+
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-track" id="testimonial-track">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <blockquote class="testimonial-quote">"Alfred's technical breadth is remarkable — he can go deep on frontend, backend, mobile, or DevOps with equal confidence. But what truly sets him apart is how he empowers the engineers around him to grow."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">VP</div>
+              <div>
+                <span class="testimonial-name">VP of Engineering</span>
+                <span class="testimonial-role">Healthcare Technology Company</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <blockquote class="testimonial-quote">"Working with Alfred on the accessibility platform was transformative. He brought not just technical skill, but genuine passion for making technology accessible to children who need it most."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">PM</div>
+              <div>
+                <span class="testimonial-name">Product Manager</span>
+                <span class="testimonial-role">Accessibility Technology Startup</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <blockquote class="testimonial-quote">"Alfred drove a 90% improvement in our app's load time and saved us $10K monthly in infrastructure costs. He thinks holistically about problems — from code quality to team velocity to business impact."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">CTO</div>
+              <div>
+                <span class="testimonial-name">CTO</span>
+                <span class="testimonial-role">Enterprise SaaS Company</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="testimonial-dots" id="testimonial-dots"></div>
+          <button class="testimonial-btn" id="testimonial-next" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-header reveal">
+            <span class="section-number">05</span>
+            <h2 class="section-title">Let's Build<br>Something Great</h2>
+          </div>
+          <p class="contact-text reveal">Looking for a technical leader who can build products end-to-end? Whether it's consulting, team leadership, or hands-on engineering — let's talk about how I can help your next project succeed.</p>
+          <div class="contact-details reveal">
+            <a href="mailto:hello@alfredreynold.com" class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              hello@alfredreynold.com
+            </a>
+            <span class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Tamil Nadu, India
+            </span>
+          </div>
+          <div class="contact-socials reveal">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+            <label for="name" class="form-label">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+            <label for="email" class="form-label">Email Address</label>
+          </div>
+          <div class="form-group">
+            <select id="service" name="service" class="form-input form-select" required>
+              <option value="" disabled selected>What can I help with?</option>
+              <option value="consulting">Technical Consulting</option>
+              <option value="leadership">Engineering Leadership</option>
+              <option value="development">Full-Stack Development</option>
+              <option value="mobile">Mobile App Development</option>
+              <option value="other">Other</option>
+            </select>
+            <label for="service" class="form-label form-label--select">Service Type</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " rows="4" required></textarea>
+            <label for="message" class="form-label">Tell Me About Your Project</label>
+          </div>
+          <button type="submit" class="form-submit">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="footer-logo">Alfred Reynold</a>
+      <p class="footer-copy">&copy; 2026 Alfred Reynold. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
-
-
 </html>
