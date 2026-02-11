@@ -18,7 +18,6 @@
 
   // --- Navigation Scroll Effect ---
   var nav = document.getElementById('nav');
-  var lastScrollY = 0;
 
   function handleNavScroll() {
     var scrollY = window.scrollY;
@@ -29,29 +28,54 @@
         nav.classList.remove('scrolled');
       }
     }
-    lastScrollY = scrollY;
   }
 
   window.addEventListener('scroll', handleNavScroll, { passive: true });
 
-  // --- Mobile Nav Toggle ---
+  // --- Mobile Nav Toggle with Backdrop ---
   var navToggle = document.getElementById('nav-toggle');
   var navLinks = document.getElementById('nav-links');
+  var navBackdrop = document.getElementById('nav-backdrop');
+
+  function openMobileNav() {
+    navToggle.classList.add('active');
+    navLinks.classList.add('open');
+    if (navBackdrop) navBackdrop.classList.add('visible');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMobileNav() {
+    navToggle.classList.remove('active');
+    navLinks.classList.remove('open');
+    if (navBackdrop) navBackdrop.classList.remove('visible');
+    document.body.style.overflow = '';
+  }
 
   if (navToggle && navLinks) {
     navToggle.addEventListener('click', function() {
-      navToggle.classList.toggle('active');
-      navLinks.classList.toggle('open');
+      if (navLinks.classList.contains('open')) {
+        closeMobileNav();
+      } else {
+        openMobileNav();
+      }
     });
+
+    if (navBackdrop) {
+      navBackdrop.addEventListener('click', closeMobileNav);
+    }
 
     // Close on link click
     var links = navLinks.querySelectorAll('.nav-link');
     for (var i = 0; i < links.length; i++) {
-      links[i].addEventListener('click', function() {
-        navToggle.classList.remove('active');
-        navLinks.classList.remove('open');
-      });
+      links[i].addEventListener('click', closeMobileNav);
     }
+
+    // Close on Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        closeMobileNav();
+      }
+    });
   }
 
   // --- Active Nav Highlighting ---
@@ -100,8 +124,13 @@
 
   // --- Reveal on Scroll (Intersection Observer) ---
   var reveals = document.querySelectorAll('.reveal');
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if ('IntersectionObserver' in window) {
+  if (prefersReducedMotion) {
+    reveals.forEach(function(el) {
+      el.classList.add('visible');
+    });
+  } else if ('IntersectionObserver' in window) {
     var revealObserver = new IntersectionObserver(function(entries) {
       entries.forEach(function(entry) {
         if (entry.isIntersecting) {
@@ -118,7 +147,6 @@
       revealObserver.observe(el);
     });
   } else {
-    // Fallback for older browsers
     reveals.forEach(function(el) {
       el.classList.add('visible');
     });
@@ -130,13 +158,12 @@
   function animateCounter(el) {
     var target = parseInt(el.getAttribute('data-target'), 10);
     var duration = 2000;
-    var start = 0;
     var startTime = null;
 
     function step(timestamp) {
       if (!startTime) startTime = timestamp;
       var progress = Math.min((timestamp - startTime) / duration, 1);
-      var eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
+      var eased = 1 - Math.pow(1 - progress, 3);
       el.textContent = Math.floor(eased * target);
       if (progress < 1) {
         requestAnimationFrame(step);
@@ -148,7 +175,7 @@
     requestAnimationFrame(step);
   }
 
-  if ('IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window && !prefersReducedMotion) {
     var statObserver = new IntersectionObserver(function(entries) {
       entries.forEach(function(entry) {
         if (entry.isIntersecting) {
@@ -161,9 +188,13 @@
     statNumbers.forEach(function(el) {
       statObserver.observe(el);
     });
+  } else {
+    statNumbers.forEach(function(el) {
+      el.textContent = el.getAttribute('data-target');
+    });
   }
 
-  // --- Testimonial Slider ---
+  // --- Testimonial Slider with Touch/Swipe Support ---
   var track = document.getElementById('testimonial-track');
   var prevBtn = document.getElementById('testimonial-prev');
   var nextBtn = document.getElementById('testimonial-next');
@@ -200,33 +231,82 @@
 
     prevBtn.addEventListener('click', function() {
       goToSlide(currentSlide - 1);
+      resetAutoSlide();
     });
 
     nextBtn.addEventListener('click', function() {
       goToSlide(currentSlide + 1);
+      resetAutoSlide();
     });
 
     for (var i = 0; i < dots.length; i++) {
       dots[i].addEventListener('click', function() {
         goToSlide(parseInt(this.getAttribute('data-index'), 10));
+        resetAutoSlide();
       });
     }
 
-    // Auto-advance every 6 seconds
-    var autoSlide = setInterval(function() {
-      goToSlide(currentSlide + 1);
-    }, 6000);
+    // Auto-advance
+    var autoSlideTimer = null;
 
-    // Pause auto-slide on hover
+    function startAutoSlide() {
+      autoSlideTimer = setInterval(function() {
+        goToSlide(currentSlide + 1);
+      }, 6000);
+    }
+
+    function resetAutoSlide() {
+      clearInterval(autoSlideTimer);
+      startAutoSlide();
+    }
+
+    startAutoSlide();
+
+    // Pause on hover (desktop)
     track.addEventListener('mouseenter', function() {
-      clearInterval(autoSlide);
+      clearInterval(autoSlideTimer);
     });
 
     track.addEventListener('mouseleave', function() {
-      autoSlide = setInterval(function() {
-        goToSlide(currentSlide + 1);
-      }, 6000);
+      startAutoSlide();
     });
+
+    // Touch/Swipe support
+    var touchStartX = 0;
+    var touchStartY = 0;
+    var touchEndX = 0;
+    var isSwiping = false;
+
+    track.addEventListener('touchstart', function(e) {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+      isSwiping = false;
+      clearInterval(autoSlideTimer);
+    }, { passive: true });
+
+    track.addEventListener('touchmove', function(e) {
+      var deltaX = Math.abs(e.changedTouches[0].screenX - touchStartX);
+      var deltaY = Math.abs(e.changedTouches[0].screenY - touchStartY);
+      // Only consider horizontal swipes
+      if (deltaX > deltaY && deltaX > 10) {
+        isSwiping = true;
+      }
+    }, { passive: true });
+
+    track.addEventListener('touchend', function(e) {
+      touchEndX = e.changedTouches[0].screenX;
+      var swipeDistance = touchStartX - touchEndX;
+      var threshold = 50;
+
+      if (isSwiping && Math.abs(swipeDistance) > threshold) {
+        if (swipeDistance > 0) {
+          goToSlide(currentSlide + 1);
+        } else {
+          goToSlide(currentSlide - 1);
+        }
+      }
+      startAutoSlide();
+    }, { passive: true });
   }
 
   // --- Contact Form ---
@@ -251,9 +331,11 @@
     });
   }
 
-  // --- Parallax Effect on Hero ---
+  // --- Parallax Effect on Hero (disabled on mobile for perf) ---
   var heroContent = document.querySelector('.hero-content');
-  if (heroContent) {
+  var isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+  if (heroContent && !isTouch && !prefersReducedMotion) {
     window.addEventListener('scroll', function() {
       var scrollY = window.scrollY;
       if (scrollY < window.innerHeight) {
@@ -262,5 +344,16 @@
       }
     }, { passive: true });
   }
+
+  // --- Window Resize: close mobile nav if resized to desktop ---
+  var resizeTimer;
+  window.addEventListener('resize', function() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function() {
+      if (window.innerWidth > 768 && navLinks && navLinks.classList.contains('open')) {
+        closeMobileNav();
+      }
+    }, 150);
+  });
 
 })();
